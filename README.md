@@ -1,2 +1,2 @@
-# vibes
+# vibes.html
 Came to rock
